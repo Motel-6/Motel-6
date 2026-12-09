@@ -4,8 +4,6 @@
 
 <br>
 <p align="center">
-  ELLOH IM MAS/MAZIEN/AYOSOM YAY
+  hi im mas, idm ref u gonna talk like im a boy although im a girl ye. 
   
 </p>
-
-
